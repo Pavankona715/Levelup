@@ -1,0 +1,7424 @@
+{
+ "python": [
+  {
+   "id": "python-1",
+   "label": "Python Fundamentals",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-2",
+     "label": "Introduction to Python",
+     "category": "python"
+    },
+    {
+     "id": "python-3",
+     "label": "Variables",
+     "category": "python"
+    },
+    {
+     "id": "python-4",
+     "label": "Data Types",
+     "category": "python",
+     "children": [
+      {
+       "id": "python-5",
+       "label": "int",
+       "category": "python"
+      },
+      {
+       "id": "python-6",
+       "label": "float",
+       "category": "python"
+      },
+      {
+       "id": "python-7",
+       "label": "bool",
+       "category": "python"
+      },
+      {
+       "id": "python-8",
+       "label": "str",
+       "category": "python"
+      },
+      {
+       "id": "python-9",
+       "label": "list",
+       "category": "python"
+      },
+      {
+       "id": "python-10",
+       "label": "tuple",
+       "category": "python"
+      },
+      {
+       "id": "python-11",
+       "label": "set",
+       "category": "python"
+      },
+      {
+       "id": "python-12",
+       "label": "dict",
+       "category": "python"
+      }
+     ]
+    },
+    {
+     "id": "python-13",
+     "label": "Operators",
+     "category": "python"
+    },
+    {
+     "id": "python-14",
+     "label": "Input & Output",
+     "category": "python"
+    },
+    {
+     "id": "python-15",
+     "label": "Comments",
+     "category": "python"
+    },
+    {
+     "id": "python-16",
+     "label": "Type Casting",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-17",
+   "label": "Control Flow",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-18",
+     "label": "if",
+     "category": "python"
+    },
+    {
+     "id": "python-19",
+     "label": "else",
+     "category": "python"
+    },
+    {
+     "id": "python-20",
+     "label": "elif",
+     "category": "python"
+    },
+    {
+     "id": "python-21",
+     "label": "Nested Conditions",
+     "category": "python"
+    },
+    {
+     "id": "python-22",
+     "label": "Match Case",
+     "category": "python"
+    },
+    {
+     "id": "python-23",
+     "label": "for Loops",
+     "category": "python"
+    },
+    {
+     "id": "python-24",
+     "label": "while Loops",
+     "category": "python"
+    },
+    {
+     "id": "python-25",
+     "label": "break",
+     "category": "python"
+    },
+    {
+     "id": "python-26",
+     "label": "continue",
+     "category": "python"
+    },
+    {
+     "id": "python-27",
+     "label": "pass",
+     "category": "python"
+    },
+    {
+     "id": "python-28",
+     "label": "Enumerate & Zip",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-29",
+   "label": "Functions",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-30",
+     "label": "Function Basics",
+     "category": "python"
+    },
+    {
+     "id": "python-31",
+     "label": "Parameters",
+     "category": "python"
+    },
+    {
+     "id": "python-32",
+     "label": "Default Arguments",
+     "category": "python"
+    },
+    {
+     "id": "python-33",
+     "label": "Keyword Arguments",
+     "category": "python"
+    },
+    {
+     "id": "python-34",
+     "label": "*args",
+     "category": "python"
+    },
+    {
+     "id": "python-35",
+     "label": "**kwargs",
+     "category": "python"
+    },
+    {
+     "id": "python-36",
+     "label": "Return Values",
+     "category": "python"
+    },
+    {
+     "id": "python-37",
+     "label": "Lambda Functions",
+     "category": "python"
+    },
+    {
+     "id": "python-38",
+     "label": "Recursion",
+     "category": "python"
+    },
+    {
+     "id": "python-39",
+     "label": "Scope",
+     "category": "python"
+    },
+    {
+     "id": "python-40",
+     "label": "Closures",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-41",
+   "label": "Collections & Data Structures",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-42",
+     "label": "Lists",
+     "category": "python",
+     "children": [
+      {
+       "id": "python-43",
+       "label": "Indexing",
+       "category": "python"
+      },
+      {
+       "id": "python-44",
+       "label": "Slicing",
+       "category": "python"
+      },
+      {
+       "id": "python-45",
+       "label": "Methods",
+       "category": "python"
+      },
+      {
+       "id": "python-46",
+       "label": "List Comprehensions",
+       "category": "python"
+      }
+     ]
+    },
+    {
+     "id": "python-47",
+     "label": "Tuples",
+     "category": "python"
+    },
+    {
+     "id": "python-48",
+     "label": "Dictionaries",
+     "category": "python",
+     "children": [
+      {
+       "id": "python-49",
+       "label": "Keys",
+       "category": "python"
+      },
+      {
+       "id": "python-50",
+       "label": "Values",
+       "category": "python"
+      },
+      {
+       "id": "python-51",
+       "label": "Nested Dictionaries",
+       "category": "python"
+      },
+      {
+       "id": "python-52",
+       "label": "Dictionary Comprehensions",
+       "category": "python"
+      }
+     ]
+    },
+    {
+     "id": "python-53",
+     "label": "Sets",
+     "category": "python"
+    },
+    {
+     "id": "python-54",
+     "label": "Stacks",
+     "category": "python"
+    },
+    {
+     "id": "python-55",
+     "label": "Queues",
+     "category": "python"
+    },
+    {
+     "id": "python-56",
+     "label": "Deque",
+     "category": "python"
+    },
+    {
+     "id": "python-57",
+     "label": "Collections Module",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-58",
+   "label": "Object-Oriented Programming",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-59",
+     "label": "Classes",
+     "category": "python"
+    },
+    {
+     "id": "python-60",
+     "label": "Objects",
+     "category": "python"
+    },
+    {
+     "id": "python-61",
+     "label": "Constructors",
+     "category": "python"
+    },
+    {
+     "id": "python-62",
+     "label": "Instance Variables",
+     "category": "python"
+    },
+    {
+     "id": "python-63",
+     "label": "Class Variables",
+     "category": "python"
+    },
+    {
+     "id": "python-64",
+     "label": "Methods",
+     "category": "python"
+    },
+    {
+     "id": "python-65",
+     "label": "Inheritance",
+     "category": "python"
+    },
+    {
+     "id": "python-66",
+     "label": "Polymorphism",
+     "category": "python"
+    },
+    {
+     "id": "python-67",
+     "label": "Encapsulation",
+     "category": "python"
+    },
+    {
+     "id": "python-68",
+     "label": "Abstraction",
+     "category": "python"
+    },
+    {
+     "id": "python-69",
+     "label": "Magic Methods",
+     "category": "python"
+    },
+    {
+     "id": "python-70",
+     "label": "Dataclasses",
+     "category": "python"
+    },
+    {
+     "id": "python-71",
+     "label": "Property Decorators",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-72",
+   "label": "Error Handling & Debugging",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-73",
+     "label": "Exceptions",
+     "category": "python"
+    },
+    {
+     "id": "python-74",
+     "label": "try",
+     "category": "python"
+    },
+    {
+     "id": "python-75",
+     "label": "except",
+     "category": "python"
+    },
+    {
+     "id": "python-76",
+     "label": "finally",
+     "category": "python"
+    },
+    {
+     "id": "python-77",
+     "label": "raise",
+     "category": "python"
+    },
+    {
+     "id": "python-78",
+     "label": "Custom Exceptions",
+     "category": "python"
+    },
+    {
+     "id": "python-79",
+     "label": "Assertions",
+     "category": "python"
+    },
+    {
+     "id": "python-80",
+     "label": "Logging",
+     "category": "python"
+    },
+    {
+     "id": "python-81",
+     "label": "Debugging",
+     "category": "python"
+    },
+    {
+     "id": "python-82",
+     "label": "Tracebacks",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-83",
+   "label": "Files & APIs",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-84",
+     "label": "Reading Files",
+     "category": "python"
+    },
+    {
+     "id": "python-85",
+     "label": "Writing Files",
+     "category": "python"
+    },
+    {
+     "id": "python-86",
+     "label": "CSV Files",
+     "category": "python"
+    },
+    {
+     "id": "python-87",
+     "label": "Excel Files",
+     "category": "python"
+    },
+    {
+     "id": "python-88",
+     "label": "JSON",
+     "category": "python"
+    },
+    {
+     "id": "python-89",
+     "label": "XML",
+     "category": "python"
+    },
+    {
+     "id": "python-90",
+     "label": "Requests Library",
+     "category": "python"
+    },
+    {
+     "id": "python-91",
+     "label": "REST APIs",
+     "category": "python"
+    },
+    {
+     "id": "python-92",
+     "label": "Authentication",
+     "category": "python"
+    },
+    {
+     "id": "python-93",
+     "label": "Pagination",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-94",
+   "label": "NumPy",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-95",
+     "label": "Arrays",
+     "category": "python"
+    },
+    {
+     "id": "python-96",
+     "label": "Vectorization",
+     "category": "python"
+    },
+    {
+     "id": "python-97",
+     "label": "Broadcasting",
+     "category": "python"
+    },
+    {
+     "id": "python-98",
+     "label": "Indexing",
+     "category": "python"
+    },
+    {
+     "id": "python-99",
+     "label": "Matrix Operations",
+     "category": "python"
+    },
+    {
+     "id": "python-100",
+     "label": "Statistics",
+     "category": "python"
+    },
+    {
+     "id": "python-101",
+     "label": "Random Module",
+     "category": "python"
+    },
+    {
+     "id": "python-102",
+     "label": "Linear Algebra",
+     "category": "python"
+    },
+    {
+     "id": "python-103",
+     "label": "Performance Optimization",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-104",
+   "label": "Pandas",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-105",
+     "label": "Series",
+     "category": "python"
+    },
+    {
+     "id": "python-106",
+     "label": "DataFrames",
+     "category": "python"
+    },
+    {
+     "id": "python-107",
+     "label": "Reading Data",
+     "category": "python"
+    },
+    {
+     "id": "python-108",
+     "label": "Writing Data",
+     "category": "python"
+    },
+    {
+     "id": "python-109",
+     "label": "Filtering",
+     "category": "python"
+    },
+    {
+     "id": "python-110",
+     "label": "Sorting",
+     "category": "python"
+    },
+    {
+     "id": "python-111",
+     "label": "Selecting Columns",
+     "category": "python"
+    },
+    {
+     "id": "python-112",
+     "label": "Selecting Rows",
+     "category": "python"
+    },
+    {
+     "id": "python-113",
+     "label": "GroupBy",
+     "category": "python"
+    },
+    {
+     "id": "python-114",
+     "label": "Aggregations",
+     "category": "python"
+    },
+    {
+     "id": "python-115",
+     "label": "Merge",
+     "category": "python"
+    },
+    {
+     "id": "python-116",
+     "label": "Join",
+     "category": "python"
+    },
+    {
+     "id": "python-117",
+     "label": "Concat",
+     "category": "python"
+    },
+    {
+     "id": "python-118",
+     "label": "Pivot Tables",
+     "category": "python"
+    },
+    {
+     "id": "python-119",
+     "label": "Melt",
+     "category": "python"
+    },
+    {
+     "id": "python-120",
+     "label": "Apply",
+     "category": "python"
+    },
+    {
+     "id": "python-121",
+     "label": "Map",
+     "category": "python"
+    },
+    {
+     "id": "python-122",
+     "label": "Transform",
+     "category": "python"
+    },
+    {
+     "id": "python-123",
+     "label": "Window Functions",
+     "category": "python"
+    },
+    {
+     "id": "python-124",
+     "label": "Time Series",
+     "category": "python"
+    },
+    {
+     "id": "python-125",
+     "label": "MultiIndex",
+     "category": "python"
+    },
+    {
+     "id": "python-126",
+     "label": "Performance Tips",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-127",
+   "label": "Data Cleaning",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-128",
+     "label": "Missing Values",
+     "category": "python"
+    },
+    {
+     "id": "python-129",
+     "label": "Duplicate Records",
+     "category": "python"
+    },
+    {
+     "id": "python-130",
+     "label": "Outlier Detection",
+     "category": "python"
+    },
+    {
+     "id": "python-131",
+     "label": "Data Validation",
+     "category": "python"
+    },
+    {
+     "id": "python-132",
+     "label": "Encoding",
+     "category": "python"
+    },
+    {
+     "id": "python-133",
+     "label": "Parsing Dates",
+     "category": "python"
+    },
+    {
+     "id": "python-134",
+     "label": "Text Cleaning",
+     "category": "python"
+    },
+    {
+     "id": "python-135",
+     "label": "Feature Engineering",
+     "category": "python"
+    },
+    {
+     "id": "python-136",
+     "label": "Normalization",
+     "category": "python"
+    },
+    {
+     "id": "python-137",
+     "label": "Standardization",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-138",
+   "label": "Data Visualization",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-139",
+     "label": "Matplotlib",
+     "category": "python"
+    },
+    {
+     "id": "python-140",
+     "label": "Plotly",
+     "category": "python"
+    },
+    {
+     "id": "python-141",
+     "label": "Plot Types",
+     "category": "python",
+     "children": [
+      {
+       "id": "python-142",
+       "label": "Line",
+       "category": "python"
+      },
+      {
+       "id": "python-143",
+       "label": "Bar",
+       "category": "python"
+      },
+      {
+       "id": "python-144",
+       "label": "Scatter",
+       "category": "python"
+      },
+      {
+       "id": "python-145",
+       "label": "Histogram",
+       "category": "python"
+      },
+      {
+       "id": "python-146",
+       "label": "Box Plot",
+       "category": "python"
+      },
+      {
+       "id": "python-147",
+       "label": "Heatmap",
+       "category": "python"
+      },
+      {
+       "id": "python-148",
+       "label": "Pie Chart",
+       "category": "python"
+      }
+     ]
+    },
+    {
+     "id": "python-149",
+     "label": "Styling",
+     "category": "python"
+    },
+    {
+     "id": "python-150",
+     "label": "Annotations",
+     "category": "python"
+    },
+    {
+     "id": "python-151",
+     "label": "Dashboards",
+     "category": "python"
+    },
+    {
+     "id": "python-152",
+     "label": "Storytelling with Data",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-153",
+   "label": "Automation",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-154",
+     "label": "Automating Reports",
+     "category": "python"
+    },
+    {
+     "id": "python-155",
+     "label": "Email Automation",
+     "category": "python"
+    },
+    {
+     "id": "python-156",
+     "label": "Scheduling Jobs",
+     "category": "python"
+    },
+    {
+     "id": "python-157",
+     "label": "Working with Excel",
+     "category": "python"
+    },
+    {
+     "id": "python-158",
+     "label": "Google Sheets API",
+     "category": "python"
+    },
+    {
+     "id": "python-159",
+     "label": "Database Connections",
+     "category": "python"
+    },
+    {
+     "id": "python-160",
+     "label": "SQL + Python",
+     "category": "python"
+    },
+    {
+     "id": "python-161",
+     "label": "Web Scraping",
+     "category": "python"
+    },
+    {
+     "id": "python-162",
+     "label": "CLI Scripts",
+     "category": "python"
+    },
+    {
+     "id": "python-163",
+     "label": "ETL Pipelines",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-164",
+   "label": "Performance & Best Practices",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-165",
+     "label": "Time Complexity",
+     "category": "python"
+    },
+    {
+     "id": "python-166",
+     "label": "Memory Optimization",
+     "category": "python"
+    },
+    {
+     "id": "python-167",
+     "label": "Vectorization",
+     "category": "python"
+    },
+    {
+     "id": "python-168",
+     "label": "Iterators",
+     "category": "python"
+    },
+    {
+     "id": "python-169",
+     "label": "Generators",
+     "category": "python"
+    },
+    {
+     "id": "python-170",
+     "label": "Context Managers",
+     "category": "python"
+    },
+    {
+     "id": "python-171",
+     "label": "Virtual Environments",
+     "category": "python"
+    },
+    {
+     "id": "python-172",
+     "label": "Package Management",
+     "category": "python"
+    },
+    {
+     "id": "python-173",
+     "label": "Code Organization",
+     "category": "python"
+    },
+    {
+     "id": "python-174",
+     "label": "Testing with pytest",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-175",
+   "label": "Product Analytics with Python",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-176",
+     "label": "Customer Segmentation",
+     "category": "python"
+    },
+    {
+     "id": "python-177",
+     "label": "Cohort Analysis",
+     "category": "python"
+    },
+    {
+     "id": "python-178",
+     "label": "Funnel Analysis",
+     "category": "python"
+    },
+    {
+     "id": "python-179",
+     "label": "Retention Analysis",
+     "category": "python"
+    },
+    {
+     "id": "python-180",
+     "label": "Churn Prediction",
+     "category": "python"
+    },
+    {
+     "id": "python-181",
+     "label": "A/B Test Analysis",
+     "category": "python"
+    },
+    {
+     "id": "python-182",
+     "label": "KPI Automation",
+     "category": "python"
+    },
+    {
+     "id": "python-183",
+     "label": "Dashboard Backend",
+     "category": "python"
+    },
+    {
+     "id": "python-184",
+     "label": "Forecasting",
+     "category": "python"
+    },
+    {
+     "id": "python-185",
+     "label": "Recommendation Analysis",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-186",
+   "label": "Company Interview Questions",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-187",
+     "label": "Google",
+     "category": "python"
+    },
+    {
+     "id": "python-188",
+     "label": "Meta",
+     "category": "python"
+    },
+    {
+     "id": "python-189",
+     "label": "Amazon",
+     "category": "python"
+    },
+    {
+     "id": "python-190",
+     "label": "Uber",
+     "category": "python"
+    },
+    {
+     "id": "python-191",
+     "label": "Airbnb",
+     "category": "python"
+    },
+    {
+     "id": "python-192",
+     "label": "Netflix",
+     "category": "python"
+    },
+    {
+     "id": "python-193",
+     "label": "Microsoft",
+     "category": "python"
+    },
+    {
+     "id": "python-194",
+     "label": "Stripe",
+     "category": "python"
+    },
+    {
+     "id": "python-195",
+     "label": "Atlassian",
+     "category": "python"
+    }
+   ]
+  },
+  {
+   "id": "python-196",
+   "label": "Python Projects",
+   "category": "python",
+   "children": [
+    {
+     "id": "python-197",
+     "label": "Sales Dashboard Automation",
+     "category": "python"
+    },
+    {
+     "id": "python-198",
+     "label": "Customer Segmentation Engine",
+     "category": "python"
+    },
+    {
+     "id": "python-199",
+     "label": "Churn Prediction Pipeline",
+     "category": "python"
+    },
+    {
+     "id": "python-200",
+     "label": "Cohort Analysis Tool",
+     "category": "python"
+    },
+    {
+     "id": "python-201",
+     "label": "Funnel Analysis Dashboard",
+     "category": "python"
+    },
+    {
+     "id": "python-202",
+     "label": "KPI Reporting Automation",
+     "category": "python"
+    },
+    {
+     "id": "python-203",
+     "label": "SQL Report Generator",
+     "category": "python"
+    },
+    {
+     "id": "python-204",
+     "label": "ETL Pipeline",
+     "category": "python"
+    },
+    {
+     "id": "python-205",
+     "label": "Marketing Analytics Dashboard",
+     "category": "python"
+    },
+    {
+     "id": "python-206",
+     "label": "End-to-End Product Analytics Project",
+     "category": "python"
+    }
+   ]
+  }
+ ],
+ "statistics": [
+  {
+   "id": "statistics-1",
+   "label": "Statistical Foundations",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-2",
+     "label": "Population vs Sample",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-3",
+     "label": "Variables",
+     "category": "statistics",
+     "children": [
+      {
+       "id": "statistics-4",
+       "label": "Numerical",
+       "category": "statistics"
+      },
+      {
+       "id": "statistics-5",
+       "label": "Categorical",
+       "category": "statistics"
+      },
+      {
+       "id": "statistics-6",
+       "label": "Continuous",
+       "category": "statistics"
+      },
+      {
+       "id": "statistics-7",
+       "label": "Discrete",
+       "category": "statistics"
+      }
+     ]
+    },
+    {
+     "id": "statistics-8",
+     "label": "Types of Data",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-9",
+     "label": "Scales of Measurement",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-10",
+     "label": "Sampling Techniques",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-11",
+     "label": "Sampling Bias",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-12",
+     "label": "Selection Bias",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-13",
+     "label": "Survivorship Bias",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-14",
+     "label": "Statistical Thinking",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-15",
+   "label": "Descriptive Statistics",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-16",
+     "label": "Mean",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-17",
+     "label": "Median",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-18",
+     "label": "Mode",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-19",
+     "label": "Minimum",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-20",
+     "label": "Maximum",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-21",
+     "label": "Range",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-22",
+     "label": "Quartiles",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-23",
+     "label": "Percentiles",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-24",
+     "label": "Interquartile Range (IQR)",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-25",
+     "label": "Variance",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-26",
+     "label": "Standard Deviation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-27",
+     "label": "Coefficient of Variation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-28",
+     "label": "Skewness",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-29",
+     "label": "Kurtosis",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-30",
+   "label": "Probability",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-31",
+     "label": "Probability Basics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-32",
+     "label": "Conditional Probability",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-33",
+     "label": "Bayes' Theorem",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-34",
+     "label": "Independence",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-35",
+     "label": "Random Variables",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-36",
+     "label": "Expected Value",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-37",
+     "label": "Variance",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-38",
+     "label": "Law of Large Numbers",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-39",
+     "label": "Central Limit Theorem",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-40",
+   "label": "Probability Distributions",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-41",
+     "label": "Uniform Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-42",
+     "label": "Bernoulli Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-43",
+     "label": "Binomial Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-44",
+     "label": "Poisson Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-45",
+     "label": "Exponential Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-46",
+     "label": "Normal Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-47",
+     "label": "Log Normal Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-48",
+     "label": "Student's t Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-49",
+     "label": "Chi-Square Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-50",
+     "label": "F Distribution",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-51",
+   "label": "Sampling & Estimation",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-52",
+     "label": "Random Sampling",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-53",
+     "label": "Stratified Sampling",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-54",
+     "label": "Cluster Sampling",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-55",
+     "label": "Sampling Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-56",
+     "label": "Standard Error",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-57",
+     "label": "Margin of Error",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-58",
+     "label": "Confidence Intervals",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-59",
+     "label": "Sample Size Calculation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-60",
+     "label": "Power Analysis",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-61",
+   "label": "Hypothesis Testing",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-62",
+     "label": "Null Hypothesis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-63",
+     "label": "Alternative Hypothesis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-64",
+     "label": "Significance Level",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-65",
+     "label": "p-value",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-66",
+     "label": "Confidence Level",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-67",
+     "label": "Type I Error",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-68",
+     "label": "Type II Error",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-69",
+     "label": "Statistical Power",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-70",
+     "label": "One-tailed Tests",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-71",
+     "label": "Two-tailed Tests",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-72",
+     "label": "Practical vs Statistical Significance",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-73",
+   "label": "Statistical Tests",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-74",
+     "label": "Z-Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-75",
+     "label": "One Sample T-Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-76",
+     "label": "Two Sample T-Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-77",
+     "label": "Paired T-Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-78",
+     "label": "Chi-Square Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-79",
+     "label": "ANOVA",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-80",
+     "label": "Mann Whitney U Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-81",
+     "label": "Wilcoxon Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-82",
+     "label": "Kruskal Wallis Test",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-83",
+     "label": "Fisher's Exact Test",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-84",
+   "label": "Correlation & Regression",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-85",
+     "label": "Covariance",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-86",
+     "label": "Pearson Correlation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-87",
+     "label": "Spearman Correlation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-88",
+     "label": "Correlation Matrix",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-89",
+     "label": "Simple Linear Regression",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-90",
+     "label": "Multiple Regression",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-91",
+     "label": "Logistic Regression",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-92",
+     "label": "R²",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-93",
+     "label": "Adjusted R²",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-94",
+     "label": "Residual Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-95",
+     "label": "Multicollinearity",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-96",
+   "label": "Experimentation",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-97",
+     "label": "A/B Testing Fundamentals",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-98",
+     "label": "Experimental Design",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-99",
+     "label": "Randomization",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-100",
+     "label": "Control Groups",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-101",
+     "label": "Treatment Groups",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-102",
+     "label": "Sample Ratio Mismatch",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-103",
+     "label": "Sequential Testing",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-104",
+     "label": "CUPED",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-105",
+     "label": "Multiple Testing Correction",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-106",
+     "label": "Guardrail Metrics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-107",
+     "label": "Success Metrics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-108",
+     "label": "Experiment Readouts",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-109",
+   "label": "Product Analytics Statistics",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-110",
+     "label": "Conversion Rate Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-111",
+     "label": "Retention Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-112",
+     "label": "Funnel Statistics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-113",
+     "label": "Churn Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-114",
+     "label": "Cohort Statistics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-115",
+     "label": "Revenue Metrics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-116",
+     "label": "User Segmentation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-117",
+     "label": "Lifetime Value Estimation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-118",
+     "label": "Forecasting Basics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-119",
+     "label": "Metric Variability",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-120",
+   "label": "Causal Inference",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-121",
+     "label": "Correlation vs Causation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-122",
+     "label": "Confounding Variables",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-123",
+     "label": "Selection Bias",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-124",
+     "label": "Simpson's Paradox",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-125",
+     "label": "Instrumental Variables",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-126",
+     "label": "Difference in Differences",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-127",
+     "label": "Propensity Score Matching",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-128",
+     "label": "Regression Discontinuity",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-129",
+     "label": "Causal Graphs (DAGs)",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-130",
+   "label": "Bayesian Statistics",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-131",
+     "label": "Bayesian Thinking",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-132",
+     "label": "Prior Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-133",
+     "label": "Likelihood",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-134",
+     "label": "Posterior Distribution",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-135",
+     "label": "Bayesian Updating",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-136",
+     "label": "Bayesian A/B Testing",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-137",
+     "label": "Credible Intervals",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-138",
+     "label": "Decision Making Under Uncertainty",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-139",
+   "label": "Interview Statistics",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-140",
+     "label": "Product Sense Statistics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-141",
+     "label": "Experiment Design Questions",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-142",
+     "label": "Metric Interpretation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-143",
+     "label": "p-value Interview Questions",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-144",
+     "label": "Confidence Interval Questions",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-145",
+     "label": "Sampling Questions",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-146",
+     "label": "Regression Questions",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-147",
+     "label": "Causality Questions",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-148",
+     "label": "Case Studies",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-149",
+   "label": "Company Interview Questions",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-150",
+     "label": "Google",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-151",
+     "label": "Meta",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-152",
+     "label": "Amazon",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-153",
+     "label": "Uber",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-154",
+     "label": "Airbnb",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-155",
+     "label": "Netflix",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-156",
+     "label": "Microsoft",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-157",
+     "label": "Stripe",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-158",
+     "label": "Atlassian",
+     "category": "statistics"
+    }
+   ]
+  },
+  {
+   "id": "statistics-159",
+   "label": "Statistics Projects",
+   "category": "statistics",
+   "children": [
+    {
+     "id": "statistics-160",
+     "label": "A/B Test Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-161",
+     "label": "Customer Retention Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-162",
+     "label": "Churn Prediction Study",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-163",
+     "label": "Marketplace Experiment Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-164",
+     "label": "Revenue Forecasting",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-165",
+     "label": "Cohort Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-166",
+     "label": "Product Funnel Analysis",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-167",
+     "label": "User Segmentation",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-168",
+     "label": "Subscription Analytics",
+     "category": "statistics"
+    },
+    {
+     "id": "statistics-169",
+     "label": "End-to-End Product Experiment Analysis",
+     "category": "statistics"
+    }
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "id": "metrics-1",
+   "label": "Product Analytics Foundations",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-2",
+     "label": "What is Product Analytics?",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-3",
+     "label": "North Star Metric",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-4",
+     "label": "Input vs Output Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-5",
+     "label": "Leading vs Lagging Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-6",
+     "label": "Vanity Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-7",
+     "label": "Actionable Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-8",
+     "label": "Counter Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-9",
+     "label": "Guardrail Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-10",
+     "label": "Diagnostic Metrics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-11",
+     "label": "KPI Frameworks",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-12",
+   "label": "Product Metric Frameworks",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-13",
+     "label": "AARRR Framework",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-14",
+       "label": "Acquisition",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-15",
+       "label": "Activation",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-16",
+       "label": "Retention",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-17",
+       "label": "Revenue",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-18",
+       "label": "Referral",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-19",
+     "label": "HEART Framework",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-20",
+       "label": "Happiness",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-21",
+       "label": "Engagement",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-22",
+       "label": "Adoption",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-23",
+       "label": "Retention",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-24",
+       "label": "Task Success",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-25",
+     "label": "North Star Framework",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-26",
+     "label": "OMTM (One Metric That Matters)",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-27",
+     "label": "OKRs & KPIs",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-28",
+   "label": "Acquisition Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-29",
+     "label": "Users",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-30",
+     "label": "New Users",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-31",
+     "label": "Returning Users",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-32",
+     "label": "Traffic Sources",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-33",
+     "label": "Organic Traffic",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-34",
+     "label": "Paid Traffic",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-35",
+     "label": "CAC",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-36",
+     "label": "CPL",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-37",
+     "label": "CTR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-38",
+     "label": "CPC",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-39",
+     "label": "CPM",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-40",
+     "label": "Install Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-41",
+     "label": "Signup Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-42",
+     "label": "Cost per Acquisition",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-43",
+   "label": "Activation Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-44",
+     "label": "Activation Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-45",
+     "label": "Time to First Value",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-46",
+     "label": "First Session Completion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-47",
+     "label": "Onboarding Completion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-48",
+     "label": "Feature Adoption",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-49",
+     "label": "First Purchase",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-50",
+     "label": "First Upload",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-51",
+     "label": "First Message",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-52",
+     "label": "First Booking",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-53",
+     "label": "Product Qualified Lead (PQL)",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-54",
+   "label": "Engagement Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-55",
+     "label": "DAU",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-56",
+     "label": "WAU",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-57",
+     "label": "MAU",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-58",
+     "label": "Stickiness (DAU/MAU)",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-59",
+     "label": "Sessions",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-60",
+     "label": "Session Length",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-61",
+     "label": "Screen Views",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-62",
+     "label": "Time Spent",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-63",
+     "label": "Feature Usage",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-64",
+     "label": "Active Time",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-65",
+     "label": "Frequency",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-66",
+     "label": "Depth of Usage",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-67",
+     "label": "User Journey",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-68",
+   "label": "Retention Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-69",
+     "label": "Day 1 Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-70",
+     "label": "Day 7 Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-71",
+     "label": "Day 30 Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-72",
+     "label": "Rolling Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-73",
+     "label": "Classic Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-74",
+     "label": "Cohort Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-75",
+     "label": "Resurrection",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-76",
+     "label": "Dormancy",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-77",
+     "label": "Churn Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-78",
+     "label": "Reactivation",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-79",
+     "label": "Survival Curves",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-80",
+     "label": "User Lifecycle",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-81",
+   "label": "Revenue Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-82",
+     "label": "Revenue",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-83",
+     "label": "Gross Revenue",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-84",
+     "label": "Net Revenue",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-85",
+     "label": "MRR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-86",
+     "label": "ARR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-87",
+     "label": "ARPU",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-88",
+     "label": "ARPPU",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-89",
+     "label": "LTV",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-90",
+     "label": "CAC Payback",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-91",
+     "label": "Gross Margin",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-92",
+     "label": "Contribution Margin",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-93",
+     "label": "Expansion Revenue",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-94",
+     "label": "Contraction Revenue",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-95",
+     "label": "Revenue per User",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-96",
+   "label": "Conversion Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-97",
+     "label": "Conversion Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-98",
+     "label": "Funnel Conversion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-99",
+     "label": "Drop-off Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-100",
+     "label": "Click-to-Signup",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-101",
+     "label": "Signup-to-Activation",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-102",
+     "label": "Activation-to-Purchase",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-103",
+     "label": "Checkout Conversion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-104",
+     "label": "Payment Success Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-105",
+     "label": "Goal Completion",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-106",
+   "label": "Funnel Analytics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-107",
+     "label": "Funnel Design",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-108",
+     "label": "Multi-step Funnels",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-109",
+     "label": "Drop-off Analysis",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-110",
+     "label": "Path Analysis",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-111",
+     "label": "User Flow",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-112",
+     "label": "Journey Mapping",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-113",
+     "label": "Conversion Optimization",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-114",
+     "label": "Bottleneck Detection",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-115",
+     "label": "Funnel Benchmarking",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-116",
+   "label": "Cohort Analysis",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-117",
+     "label": "Acquisition Cohorts",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-118",
+     "label": "Behavioral Cohorts",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-119",
+     "label": "Revenue Cohorts",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-120",
+     "label": "Retention Curves",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-121",
+     "label": "Cohort Heatmaps",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-122",
+     "label": "Weekly Cohorts",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-123",
+     "label": "Monthly Cohorts",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-124",
+     "label": "Segmentation",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-125",
+     "label": "Cohort Comparisons",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-126",
+   "label": "Marketplace Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-127",
+     "label": "Supply",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-128",
+     "label": "Demand",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-129",
+     "label": "Liquidity",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-130",
+     "label": "Fill Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-131",
+     "label": "Utilization",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-132",
+     "label": "Wait Time",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-133",
+     "label": "Acceptance Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-134",
+     "label": "Cancellation Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-135",
+     "label": "Matching Efficiency",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-136",
+     "label": "Take Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-137",
+     "label": "Marketplace Balance",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-138",
+     "label": "Geographic Coverage",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-139",
+   "label": "SaaS Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-140",
+     "label": "MRR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-141",
+     "label": "ARR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-142",
+     "label": "Expansion MRR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-143",
+     "label": "Contraction MRR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-144",
+     "label": "Churn MRR",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-145",
+     "label": "Logo Churn",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-146",
+     "label": "Net Revenue Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-147",
+     "label": "Gross Revenue Retention",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-148",
+     "label": "Trial Conversion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-149",
+     "label": "Seat Expansion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-150",
+     "label": "CAC Payback",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-151",
+     "label": "Rule of 40",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-152",
+   "label": "E-commerce Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-153",
+     "label": "GMV",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-154",
+     "label": "AOV",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-155",
+     "label": "Basket Size",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-156",
+     "label": "Checkout Conversion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-157",
+     "label": "Cart Abandonment",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-158",
+     "label": "Repeat Purchase Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-159",
+     "label": "Product Views",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-160",
+     "label": "Inventory Turnover",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-161",
+     "label": "Return Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-162",
+     "label": "Revenue per Visitor",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-163",
+   "label": "Social Media Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-164",
+     "label": "DAU",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-165",
+     "label": "Content Creation Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-166",
+     "label": "Likes",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-167",
+     "label": "Comments",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-168",
+     "label": "Shares",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-169",
+     "label": "Watch Time",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-170",
+     "label": "Followers",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-171",
+     "label": "Virality Coefficient",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-172",
+     "label": "Network Effects",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-173",
+     "label": "Creator Retention",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-174",
+   "label": "Subscription Metrics",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-175",
+     "label": "Trial Starts",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-176",
+     "label": "Trial Conversion",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-177",
+     "label": "Paid Subscribers",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-178",
+     "label": "Renewal Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-179",
+     "label": "Downgrade Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-180",
+     "label": "Upgrade Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-181",
+     "label": "Subscription Churn",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-182",
+     "label": "Revenue Churn",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-183",
+     "label": "Win-back Rate",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-184",
+     "label": "Customer Lifetime",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-185",
+   "label": "Metric Trees",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-186",
+     "label": "Revenue Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-187",
+     "label": "Retention Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-188",
+     "label": "Engagement Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-189",
+     "label": "Marketplace Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-190",
+     "label": "Growth Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-191",
+     "label": "Subscription Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-192",
+     "label": "Ads Revenue Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-193",
+     "label": "North Star Trees",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-194",
+   "label": "Metric Interpretation",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-195",
+     "label": "Root Cause Analysis",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-196",
+     "label": "Metric Trade-offs",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-197",
+     "label": "Correlation vs Causation",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-198",
+     "label": "Seasonality",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-199",
+     "label": "Anomaly Detection",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-200",
+     "label": "Metric Decomposition",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-201",
+     "label": "Business Context",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-202",
+     "label": "Executive Communication",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-203",
+     "label": "Decision Making",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-204",
+   "label": "Product Sense Cases",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-205",
+     "label": "DAU Dropped",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-206",
+     "label": "Retention Declined",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-207",
+     "label": "Revenue Fell",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-208",
+     "label": "Conversion Decreased",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-209",
+     "label": "Churn Increased",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-210",
+     "label": "Marketplace Imbalance",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-211",
+     "label": "Notifications Not Working",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-212",
+     "label": "Search Usage Declined",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-213",
+     "label": "Watch Time Reduced",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-214",
+     "label": "Feature Adoption Failed",
+     "category": "metrics"
+    }
+   ]
+  },
+  {
+   "id": "metrics-215",
+   "label": "Company Metric Systems",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-216",
+     "label": "Google",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-217",
+       "label": "Search",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-218",
+       "label": "YouTube",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-219",
+       "label": "Ads",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-220",
+       "label": "Maps",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-221",
+     "label": "Meta",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-222",
+       "label": "Facebook",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-223",
+       "label": "Instagram",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-224",
+       "label": "Reels",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-225",
+       "label": "Threads",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-226",
+     "label": "Uber",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-227",
+       "label": "Rider Metrics",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-228",
+       "label": "Driver Metrics",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-229",
+       "label": "Marketplace Health",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-230",
+     "label": "Airbnb",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-231",
+       "label": "Guests",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-232",
+       "label": "Hosts",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-233",
+       "label": "Listings",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-234",
+     "label": "Amazon",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-235",
+       "label": "Retail",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-236",
+       "label": "Prime",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-237",
+       "label": "Logistics",
+       "category": "metrics"
+      }
+     ]
+    },
+    {
+     "id": "metrics-238",
+     "label": "Netflix",
+     "category": "metrics",
+     "children": [
+      {
+       "id": "metrics-239",
+       "label": "Viewing",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-240",
+       "label": "Recommendations",
+       "category": "metrics"
+      },
+      {
+       "id": "metrics-241",
+       "label": "Retention",
+       "category": "metrics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "metrics-242",
+   "label": "Product Metrics Projects",
+   "category": "metrics",
+   "children": [
+    {
+     "id": "metrics-243",
+     "label": "Build a North Star Metric",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-244",
+     "label": "Design a Metric Tree",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-245",
+     "label": "Analyze an AARRR Funnel",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-246",
+     "label": "Cohort Retention Dashboard",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-247",
+     "label": "SaaS KPI Dashboard",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-248",
+     "label": "Marketplace Health Dashboard",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-249",
+     "label": "E-commerce KPI Dashboard",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-250",
+     "label": "Subscription Analytics",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-251",
+     "label": "Executive KPI Report",
+     "category": "metrics"
+    },
+    {
+     "id": "metrics-252",
+     "label": "End-to-End Product Metrics Case Study",
+     "category": "metrics"
+    }
+   ]
+  }
+ ],
+ "experimentation": [
+  {
+   "id": "experimentation-1",
+   "label": "Experimentation Foundations",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-2",
+     "label": "Why Experiment?",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-3",
+     "label": "Scientific Method",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-4",
+     "label": "Product Experiment Lifecycle",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-5",
+     "label": "Hypothesis Formation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-6",
+     "label": "Opportunity Identification",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-7",
+     "label": "Experiment Types",
+     "category": "experimentation",
+     "children": [
+      {
+       "id": "experimentation-8",
+       "label": "A/B Testing",
+       "category": "experimentation"
+      },
+      {
+       "id": "experimentation-9",
+       "label": "A/A Testing",
+       "category": "experimentation"
+      },
+      {
+       "id": "experimentation-10",
+       "label": "Multivariate Testing",
+       "category": "experimentation"
+      },
+      {
+       "id": "experimentation-11",
+       "label": "Switchback Experiments",
+       "category": "experimentation"
+      },
+      {
+       "id": "experimentation-12",
+       "label": "Geo Experiments",
+       "category": "experimentation"
+      },
+      {
+       "id": "experimentation-13",
+       "label": "Holdout Experiments",
+       "category": "experimentation"
+      }
+     ]
+    },
+    {
+     "id": "experimentation-14",
+     "label": "Experiment Workflow",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-15",
+   "label": "Hypothesis Design",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-16",
+     "label": "Problem Statement",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-17",
+     "label": "Research Questions",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-18",
+     "label": "Assumptions",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-19",
+     "label": "Success Criteria",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-20",
+     "label": "Expected Impact",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-21",
+     "label": "Risk Assessment",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-22",
+     "label": "Prioritization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-23",
+     "label": "Hypothesis Templates",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-24",
+   "label": "Metrics Selection",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-25",
+     "label": "Primary Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-26",
+     "label": "Secondary Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-27",
+     "label": "Guardrail Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-28",
+     "label": "Counter Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-29",
+     "label": "Leading Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-30",
+     "label": "Lagging Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-31",
+     "label": "North Star Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-32",
+     "label": "Business Metrics",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-33",
+     "label": "User Experience Metrics",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-34",
+   "label": "Experimental Design",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-35",
+     "label": "Randomization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-36",
+     "label": "Treatment Groups",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-37",
+     "label": "Control Groups",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-38",
+     "label": "Unit of Randomization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-39",
+     "label": "User-level Randomization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-40",
+     "label": "Session-level Randomization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-41",
+     "label": "Cluster Randomization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-42",
+     "label": "Traffic Allocation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-43",
+     "label": "Feature Flags",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-44",
+     "label": "Experiment Duration",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-45",
+   "label": "Sample Size & Power",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-46",
+     "label": "Statistical Power",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-47",
+     "label": "Effect Size",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-48",
+     "label": "Minimum Detectable Effect",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-49",
+     "label": "Confidence Level",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-50",
+     "label": "Significance Level",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-51",
+     "label": "Sample Size Calculation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-52",
+     "label": "Variance Estimation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-53",
+     "label": "Runtime Estimation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-54",
+     "label": "Power Curves",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-55",
+   "label": "Running Experiments",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-56",
+     "label": "Launch Checklist",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-57",
+     "label": "Quality Assurance",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-58",
+     "label": "Monitoring",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-59",
+     "label": "Traffic Validation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-60",
+     "label": "Data Validation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-61",
+     "label": "Logging",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-62",
+     "label": "Rollbacks",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-63",
+     "label": "Kill Switches",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-64",
+     "label": "Experiment Governance",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-65",
+   "label": "Common Experiment Pitfalls",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-66",
+     "label": "Sample Ratio Mismatch (SRM)",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-67",
+     "label": "Novelty Effect",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-68",
+     "label": "Network Effects",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-69",
+     "label": "Spillover Effects",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-70",
+     "label": "Peeking",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-71",
+     "label": "Simpson's Paradox",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-72",
+     "label": "Multiple Comparisons",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-73",
+     "label": "Survivorship Bias",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-74",
+     "label": "Selection Bias",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-75",
+     "label": "Instrumentation Bugs",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-76",
+   "label": "Statistical Analysis",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-77",
+     "label": "P-values",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-78",
+     "label": "Confidence Intervals",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-79",
+     "label": "Lift Calculation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-80",
+     "label": "Relative Change",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-81",
+     "label": "Absolute Change",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-82",
+     "label": "T-tests",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-83",
+     "label": "Chi-square Tests",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-84",
+     "label": "Bayesian Analysis",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-85",
+     "label": "Bootstrap Methods",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-86",
+     "label": "Variance Reduction",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-87",
+   "label": "Advanced Experimentation",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-88",
+     "label": "CUPED",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-89",
+     "label": "Sequential Testing",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-90",
+     "label": "Multi-Armed Bandits",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-91",
+     "label": "Multi-cell Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-92",
+     "label": "Adaptive Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-93",
+     "label": "Factorial Designs",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-94",
+     "label": "Switchback Testing",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-95",
+     "label": "Geo Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-96",
+     "label": "Synthetic Controls",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-97",
+     "label": "Causal Inference",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-98",
+   "label": "Decision Making",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-99",
+     "label": "Ship or Don't Ship",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-100",
+     "label": "Tradeoff Analysis",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-101",
+     "label": "Metric Interpretation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-102",
+     "label": "Root Cause Analysis",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-103",
+     "label": "Business Context",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-104",
+     "label": "Risk Evaluation",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-105",
+     "label": "Executive Recommendations",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-106",
+     "label": "Follow-up Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-107",
+     "label": "Experiment Documentation",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-108",
+   "label": "Product Experimentation",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-109",
+     "label": "Onboarding Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-110",
+     "label": "Pricing Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-111",
+     "label": "Search Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-112",
+     "label": "Recommendation Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-113",
+     "label": "Notification Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-114",
+     "label": "Feed Ranking Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-115",
+     "label": "Checkout Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-116",
+     "label": "Subscription Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-117",
+     "label": "Ads Experiments",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-118",
+     "label": "Marketplace Experiments",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-119",
+   "label": "Company Case Studies",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-120",
+     "label": "Google Search Ranking",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-121",
+     "label": "YouTube Recommendations",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-122",
+     "label": "Gmail Notifications",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-123",
+     "label": "Meta Feed Ranking",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-124",
+     "label": "Instagram Reels",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-125",
+     "label": "Uber Surge Pricing",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-126",
+     "label": "Airbnb Search Ranking",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-127",
+     "label": "Amazon Checkout",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-128",
+     "label": "Netflix Recommendations",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-129",
+     "label": "Spotify Playlists",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-130",
+   "label": "Interview Questions",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-131",
+     "label": "Experiment Design",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-132",
+     "label": "Metric Selection",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-133",
+     "label": "Sample Size",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-134",
+     "label": "Statistical Significance",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-135",
+     "label": "SRM Detection",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-136",
+     "label": "CUPED Questions",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-137",
+     "label": "Causal Inference",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-138",
+     "label": "Product Cases",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-139",
+     "label": "Decision Making",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-140",
+     "label": "MAANG Interview Cases",
+     "category": "experimentation"
+    }
+   ]
+  },
+  {
+   "id": "experimentation-141",
+   "label": "Experimentation Projects",
+   "category": "experimentation",
+   "children": [
+    {
+     "id": "experimentation-142",
+     "label": "Design an A/B Test",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-143",
+     "label": "Analyze a Failed Experiment",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-144",
+     "label": "Build an Experiment Dashboard",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-145",
+     "label": "Pricing Experiment Analysis",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-146",
+     "label": "Notification Experiment",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-147",
+     "label": "Checkout Optimization",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-148",
+     "label": "Recommendation System Experiment",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-149",
+     "label": "Marketplace Experiment",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-150",
+     "label": "End-to-End Experiment Review",
+     "category": "experimentation"
+    },
+    {
+     "id": "experimentation-151",
+     "label": "Executive Experiment Presentation",
+     "category": "experimentation"
+    }
+   ]
+  }
+ ],
+ "dashboards": [
+  {
+   "id": "dashboards-1",
+   "label": "Dashboard Fundamentals",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-2",
+     "label": "What is a Dashboard?",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-3",
+     "label": "Dashboard vs Report",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-4",
+     "label": "Dashboard Types",
+     "category": "dashboards",
+     "children": [
+      {
+       "id": "dashboards-5",
+       "label": "Operational Dashboard",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-6",
+       "label": "Tactical Dashboard",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-7",
+       "label": "Strategic Dashboard",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-8",
+       "label": "Executive Dashboard",
+       "category": "dashboards"
+      }
+     ]
+    },
+    {
+     "id": "dashboards-9",
+     "label": "KPI Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-10",
+     "label": "Self-Service Analytics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-11",
+     "label": "Dashboard Lifecycle",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-12",
+   "label": "KPI Design",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-13",
+     "label": "Business Objectives",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-14",
+     "label": "KPI Selection",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-15",
+     "label": "North Star Metrics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-16",
+     "label": "Input Metrics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-17",
+     "label": "Output Metrics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-18",
+     "label": "Leading Indicators",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-19",
+     "label": "Lagging Indicators",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-20",
+     "label": "Guardrail Metrics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-21",
+     "label": "Counter Metrics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-22",
+     "label": "Metric Hierarchies",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-23",
+   "label": "Dashboard Information Architecture",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-24",
+     "label": "Executive Summary",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-25",
+     "label": "KPI Cards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-26",
+     "label": "Trend Analysis",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-27",
+     "label": "Drill-downs",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-28",
+     "label": "Detail Views",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-29",
+     "label": "Navigation",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-30",
+     "label": "Filters",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-31",
+     "label": "Global Controls",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-32",
+     "label": "Dashboard Sections",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-33",
+   "label": "Data Visualization",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-34",
+     "label": "Bar Charts",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-35",
+     "label": "Line Charts",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-36",
+     "label": "Area Charts",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-37",
+     "label": "Scatter Plots",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-38",
+     "label": "Histograms",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-39",
+     "label": "Heatmaps",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-40",
+     "label": "Treemaps",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-41",
+     "label": "Funnel Charts",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-42",
+     "label": "Sankey Diagrams",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-43",
+     "label": "Waterfall Charts",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-44",
+     "label": "Bullet Charts",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-45",
+     "label": "Box Plots",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-46",
+     "label": "Maps",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-47",
+     "label": "KPI Cards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-48",
+     "label": "Sparklines",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-49",
+   "label": "Visualization Best Practices",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-50",
+     "label": "Choosing the Right Chart",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-51",
+     "label": "Color Theory",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-52",
+     "label": "Accessibility",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-53",
+     "label": "Data Ink Ratio",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-54",
+     "label": "Avoiding Chart Junk",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-55",
+     "label": "Labeling",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-56",
+     "label": "Annotations",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-57",
+     "label": "Consistency",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-58",
+     "label": "White Space",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-59",
+     "label": "Visual Hierarchy",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-60",
+   "label": "Dashboard UX",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-61",
+     "label": "User Personas",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-62",
+     "label": "Executive UX",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-63",
+     "label": "Analyst UX",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-64",
+     "label": "Manager UX",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-65",
+     "label": "Mobile Dashboards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-66",
+     "label": "Responsive Design",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-67",
+     "label": "Navigation Patterns",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-68",
+     "label": "Drill-down Experience",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-69",
+     "label": "Cross-filtering",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-70",
+     "label": "Dashboard Performance",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-71",
+   "label": "Storytelling with Data",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-72",
+     "label": "Business Narrative",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-73",
+     "label": "Executive Summary",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-74",
+     "label": "Highlight Insights",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-75",
+     "label": "Root Cause Analysis",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-76",
+     "label": "Recommendations",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-77",
+     "label": "Action Items",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-78",
+     "label": "Context",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-79",
+     "label": "Benchmarks",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-80",
+     "label": "Data Storytelling",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-81",
+   "label": "Dashboard Analytics",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-82",
+     "label": "Trend Analysis",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-83",
+     "label": "Cohort Dashboards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-84",
+     "label": "Funnel Dashboards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-85",
+     "label": "Retention Dashboards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-86",
+     "label": "Segmentation",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-87",
+     "label": "Geographic Analysis",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-88",
+     "label": "Time Series",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-89",
+     "label": "Forecasting",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-90",
+     "label": "Anomaly Detection",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-91",
+     "label": "Comparative Analysis",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-92",
+   "label": "Product Dashboards",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-93",
+     "label": "Growth Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-94",
+     "label": "Acquisition Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-95",
+     "label": "Activation Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-96",
+     "label": "Engagement Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-97",
+     "label": "Retention Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-98",
+     "label": "Revenue Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-99",
+     "label": "Marketplace Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-100",
+     "label": "Experiment Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-101",
+     "label": "Executive KPI Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-102",
+     "label": "North Star Dashboard",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-103",
+   "label": "Business Dashboards",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-104",
+     "label": "Sales Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-105",
+     "label": "Marketing Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-106",
+     "label": "Finance Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-107",
+     "label": "Customer Success Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-108",
+     "label": "Operations Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-109",
+     "label": "HR Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-110",
+     "label": "Support Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-111",
+     "label": "Supply Chain Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-112",
+     "label": "Executive Business Review",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-113",
+   "label": "Dashboard Tools",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-114",
+     "label": "Tableau",
+     "category": "dashboards",
+     "children": [
+      {
+       "id": "dashboards-115",
+       "label": "Calculated Fields",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-116",
+       "label": "LOD Expressions",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-117",
+       "label": "Parameters",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-118",
+       "label": "Dashboard Actions",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-119",
+       "label": "Performance Optimization",
+       "category": "dashboards"
+      }
+     ]
+    },
+    {
+     "id": "dashboards-120",
+     "label": "Power BI",
+     "category": "dashboards",
+     "children": [
+      {
+       "id": "dashboards-121",
+       "label": "DAX",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-122",
+       "label": "Power Query",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-123",
+       "label": "Data Modeling",
+       "category": "dashboards"
+      },
+      {
+       "id": "dashboards-124",
+       "label": "Row-Level Security",
+       "category": "dashboards"
+      }
+     ]
+    },
+    {
+     "id": "dashboards-125",
+     "label": "Looker",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-126",
+     "label": "Looker Studio",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-127",
+     "label": "Metabase",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-128",
+     "label": "Apache Superset",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-129",
+     "label": "Hex",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-130",
+   "label": "Dashboard Engineering",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-131",
+     "label": "Data Refresh",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-132",
+     "label": "Incremental Models",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-133",
+     "label": "Caching",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-134",
+     "label": "Query Optimization",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-135",
+     "label": "Row-Level Security",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-136",
+     "label": "Access Control",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-137",
+     "label": "Versioning",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-138",
+     "label": "Monitoring",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-139",
+     "label": "Data Quality",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-140",
+     "label": "Documentation",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-141",
+   "label": "Executive Reporting",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-142",
+     "label": "Weekly Business Review",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-143",
+     "label": "Monthly Business Review",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-144",
+     "label": "Quarterly Business Review",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-145",
+     "label": "Board Metrics",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-146",
+     "label": "Investor Dashboards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-147",
+     "label": "OKR Reporting",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-148",
+     "label": "KPI Reviews",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-149",
+     "label": "Decision Support",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-150",
+     "label": "Risk Reporting",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-151",
+     "label": "Executive Communication",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-152",
+   "label": "Dashboard Interview Questions",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-153",
+     "label": "Dashboard Design",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-154",
+     "label": "KPI Selection",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-155",
+     "label": "Visualization Choice",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-156",
+     "label": "Product Dashboard Cases",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-157",
+     "label": "Executive Reporting Cases",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-158",
+     "label": "Tableau Interview Questions",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-159",
+     "label": "Power BI Interview Questions",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-160",
+     "label": "Business Case Dashboards",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-161",
+     "label": "MAANG Dashboard Questions",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-162",
+     "label": "Stakeholder Communication",
+     "category": "dashboards"
+    }
+   ]
+  },
+  {
+   "id": "dashboards-163",
+   "label": "Dashboard Projects",
+   "category": "dashboards",
+   "children": [
+    {
+     "id": "dashboards-164",
+     "label": "Executive KPI Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-165",
+     "label": "SaaS Metrics Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-166",
+     "label": "Marketplace Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-167",
+     "label": "E-commerce Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-168",
+     "label": "Product Analytics Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-169",
+     "label": "Cohort Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-170",
+     "label": "Retention Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-171",
+     "label": "Experiment Monitoring Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-172",
+     "label": "Company OKR Dashboard",
+     "category": "dashboards"
+    },
+    {
+     "id": "dashboards-173",
+     "label": "End-to-End Executive Dashboard",
+     "category": "dashboards"
+    }
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "cases-1",
+   "label": "Problem Solving Frameworks",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-2",
+     "label": "Structured Thinking",
+     "category": "cases"
+    },
+    {
+     "id": "cases-3",
+     "label": "MECE Framework",
+     "category": "cases"
+    },
+    {
+     "id": "cases-4",
+     "label": "Issue Trees",
+     "category": "cases"
+    },
+    {
+     "id": "cases-5",
+     "label": "Root Cause Analysis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-6",
+     "label": "First Principles Thinking",
+     "category": "cases"
+    },
+    {
+     "id": "cases-7",
+     "label": "Hypothesis Driven Analysis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-8",
+     "label": "Decision Trees",
+     "category": "cases"
+    },
+    {
+     "id": "cases-9",
+     "label": "5 Whys",
+     "category": "cases"
+    },
+    {
+     "id": "cases-10",
+     "label": "Fishbone Diagram",
+     "category": "cases"
+    },
+    {
+     "id": "cases-11",
+     "label": "Prioritization Frameworks",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-12",
+   "label": "Product Sense",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-13",
+     "label": "Understand the Product",
+     "category": "cases"
+    },
+    {
+     "id": "cases-14",
+     "label": "Define Success",
+     "category": "cases"
+    },
+    {
+     "id": "cases-15",
+     "label": "Identify Users",
+     "category": "cases"
+    },
+    {
+     "id": "cases-16",
+     "label": "User Journey",
+     "category": "cases"
+    },
+    {
+     "id": "cases-17",
+     "label": "User Pain Points",
+     "category": "cases"
+    },
+    {
+     "id": "cases-18",
+     "label": "Product Goals",
+     "category": "cases"
+    },
+    {
+     "id": "cases-19",
+     "label": "Feature Evaluation",
+     "category": "cases"
+    },
+    {
+     "id": "cases-20",
+     "label": "Trade-off Analysis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-21",
+     "label": "Opportunity Sizing",
+     "category": "cases"
+    },
+    {
+     "id": "cases-22",
+     "label": "Product Strategy",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-23",
+   "label": "Metrics Diagnosis",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-24",
+     "label": "DAU Dropped",
+     "category": "cases"
+    },
+    {
+     "id": "cases-25",
+     "label": "MAU Dropped",
+     "category": "cases"
+    },
+    {
+     "id": "cases-26",
+     "label": "Revenue Declined",
+     "category": "cases"
+    },
+    {
+     "id": "cases-27",
+     "label": "Conversion Dropped",
+     "category": "cases"
+    },
+    {
+     "id": "cases-28",
+     "label": "Retention Declined",
+     "category": "cases"
+    },
+    {
+     "id": "cases-29",
+     "label": "Churn Increased",
+     "category": "cases"
+    },
+    {
+     "id": "cases-30",
+     "label": "CTR Reduced",
+     "category": "cases"
+    },
+    {
+     "id": "cases-31",
+     "label": "Session Time Reduced",
+     "category": "cases"
+    },
+    {
+     "id": "cases-32",
+     "label": "Engagement Declined",
+     "category": "cases"
+    },
+    {
+     "id": "cases-33",
+     "label": "North Star Metric Declined",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-34",
+   "label": "Growth Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-35",
+     "label": "User Growth",
+     "category": "cases"
+    },
+    {
+     "id": "cases-36",
+     "label": "Activation Improvement",
+     "category": "cases"
+    },
+    {
+     "id": "cases-37",
+     "label": "Retention Improvement",
+     "category": "cases"
+    },
+    {
+     "id": "cases-38",
+     "label": "Referral Growth",
+     "category": "cases"
+    },
+    {
+     "id": "cases-39",
+     "label": "Revenue Growth",
+     "category": "cases"
+    },
+    {
+     "id": "cases-40",
+     "label": "Virality",
+     "category": "cases"
+    },
+    {
+     "id": "cases-41",
+     "label": "Growth Loops",
+     "category": "cases"
+    },
+    {
+     "id": "cases-42",
+     "label": "Network Effects",
+     "category": "cases"
+    },
+    {
+     "id": "cases-43",
+     "label": "Growth Experiments",
+     "category": "cases"
+    },
+    {
+     "id": "cases-44",
+     "label": "Market Expansion",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-45",
+   "label": "Funnel Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-46",
+     "label": "Signup Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-47",
+     "label": "Checkout Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-48",
+     "label": "Booking Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-49",
+     "label": "Subscription Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-50",
+     "label": "Payment Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-51",
+     "label": "Lead Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-52",
+     "label": "Marketing Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-53",
+     "label": "Multi-step Funnels",
+     "category": "cases"
+    },
+    {
+     "id": "cases-54",
+     "label": "Drop-off Diagnosis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-55",
+     "label": "Funnel Optimization",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-56",
+   "label": "Retention Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-57",
+     "label": "Day 1 Retention",
+     "category": "cases"
+    },
+    {
+     "id": "cases-58",
+     "label": "Day 7 Retention",
+     "category": "cases"
+    },
+    {
+     "id": "cases-59",
+     "label": "Day 30 Retention",
+     "category": "cases"
+    },
+    {
+     "id": "cases-60",
+     "label": "Cohort Analysis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-61",
+     "label": "Churn Diagnosis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-62",
+     "label": "Reactivation",
+     "category": "cases"
+    },
+    {
+     "id": "cases-63",
+     "label": "User Lifecycle",
+     "category": "cases"
+    },
+    {
+     "id": "cases-64",
+     "label": "Habit Formation",
+     "category": "cases"
+    },
+    {
+     "id": "cases-65",
+     "label": "Sticky Features",
+     "category": "cases"
+    },
+    {
+     "id": "cases-66",
+     "label": "Long-term Engagement",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-67",
+   "label": "Marketplace Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-68",
+     "label": "Supply Problems",
+     "category": "cases"
+    },
+    {
+     "id": "cases-69",
+     "label": "Demand Problems",
+     "category": "cases"
+    },
+    {
+     "id": "cases-70",
+     "label": "Liquidity",
+     "category": "cases"
+    },
+    {
+     "id": "cases-71",
+     "label": "Matching Efficiency",
+     "category": "cases"
+    },
+    {
+     "id": "cases-72",
+     "label": "Pricing",
+     "category": "cases"
+    },
+    {
+     "id": "cases-73",
+     "label": "Surge Pricing",
+     "category": "cases"
+    },
+    {
+     "id": "cases-74",
+     "label": "Driver Retention",
+     "category": "cases"
+    },
+    {
+     "id": "cases-75",
+     "label": "Customer Retention",
+     "category": "cases"
+    },
+    {
+     "id": "cases-76",
+     "label": "Geographic Expansion",
+     "category": "cases"
+    },
+    {
+     "id": "cases-77",
+     "label": "Marketplace Health",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-78",
+   "label": "Revenue Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-79",
+     "label": "Revenue Decline",
+     "category": "cases"
+    },
+    {
+     "id": "cases-80",
+     "label": "Pricing Strategy",
+     "category": "cases"
+    },
+    {
+     "id": "cases-81",
+     "label": "Subscription Growth",
+     "category": "cases"
+    },
+    {
+     "id": "cases-82",
+     "label": "Monetization",
+     "category": "cases"
+    },
+    {
+     "id": "cases-83",
+     "label": "Upselling",
+     "category": "cases"
+    },
+    {
+     "id": "cases-84",
+     "label": "Cross-selling",
+     "category": "cases"
+    },
+    {
+     "id": "cases-85",
+     "label": "Lifetime Value",
+     "category": "cases"
+    },
+    {
+     "id": "cases-86",
+     "label": "Profitability",
+     "category": "cases"
+    },
+    {
+     "id": "cases-87",
+     "label": "Unit Economics",
+     "category": "cases"
+    },
+    {
+     "id": "cases-88",
+     "label": "Revenue Forecasting",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-89",
+   "label": "Experiment Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-90",
+     "label": "Design an Experiment",
+     "category": "cases"
+    },
+    {
+     "id": "cases-91",
+     "label": "Metric Selection",
+     "category": "cases"
+    },
+    {
+     "id": "cases-92",
+     "label": "Success Criteria",
+     "category": "cases"
+    },
+    {
+     "id": "cases-93",
+     "label": "Sample Size",
+     "category": "cases"
+    },
+    {
+     "id": "cases-94",
+     "label": "Analyze Results",
+     "category": "cases"
+    },
+    {
+     "id": "cases-95",
+     "label": "Ship / No Ship",
+     "category": "cases"
+    },
+    {
+     "id": "cases-96",
+     "label": "Failed Experiments",
+     "category": "cases"
+    },
+    {
+     "id": "cases-97",
+     "label": "Follow-up Experiments",
+     "category": "cases"
+    },
+    {
+     "id": "cases-98",
+     "label": "Trade-offs",
+     "category": "cases"
+    },
+    {
+     "id": "cases-99",
+     "label": "Executive Recommendations",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-100",
+   "label": "Feature Launch Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-101",
+     "label": "New Feature Success",
+     "category": "cases"
+    },
+    {
+     "id": "cases-102",
+     "label": "Feature Adoption",
+     "category": "cases"
+    },
+    {
+     "id": "cases-103",
+     "label": "Feature Failure",
+     "category": "cases"
+    },
+    {
+     "id": "cases-104",
+     "label": "Rollback Decisions",
+     "category": "cases"
+    },
+    {
+     "id": "cases-105",
+     "label": "MVP Evaluation",
+     "category": "cases"
+    },
+    {
+     "id": "cases-106",
+     "label": "Beta Launch",
+     "category": "cases"
+    },
+    {
+     "id": "cases-107",
+     "label": "Feature Sunset",
+     "category": "cases"
+    },
+    {
+     "id": "cases-108",
+     "label": "Product Iteration",
+     "category": "cases"
+    },
+    {
+     "id": "cases-109",
+     "label": "User Feedback Analysis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-110",
+     "label": "Go-to-Market Metrics",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-111",
+   "label": "Company-Specific Cases",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-112",
+     "label": "Google",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-113",
+       "label": "Search",
+       "category": "cases"
+      },
+      {
+       "id": "cases-114",
+       "label": "Maps",
+       "category": "cases"
+      },
+      {
+       "id": "cases-115",
+       "label": "YouTube",
+       "category": "cases"
+      },
+      {
+       "id": "cases-116",
+       "label": "Ads",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-117",
+     "label": "Meta",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-118",
+       "label": "Facebook Feed",
+       "category": "cases"
+      },
+      {
+       "id": "cases-119",
+       "label": "Instagram Reels",
+       "category": "cases"
+      },
+      {
+       "id": "cases-120",
+       "label": "Stories",
+       "category": "cases"
+      },
+      {
+       "id": "cases-121",
+       "label": "Threads",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-122",
+     "label": "Amazon",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-123",
+       "label": "Prime",
+       "category": "cases"
+      },
+      {
+       "id": "cases-124",
+       "label": "Retail",
+       "category": "cases"
+      },
+      {
+       "id": "cases-125",
+       "label": "Logistics",
+       "category": "cases"
+      },
+      {
+       "id": "cases-126",
+       "label": "Alexa",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-127",
+     "label": "Uber",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-128",
+       "label": "Rider Experience",
+       "category": "cases"
+      },
+      {
+       "id": "cases-129",
+       "label": "Driver Marketplace",
+       "category": "cases"
+      },
+      {
+       "id": "cases-130",
+       "label": "Eats",
+       "category": "cases"
+      },
+      {
+       "id": "cases-131",
+       "label": "Pricing",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-132",
+     "label": "Airbnb",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-133",
+       "label": "Search Ranking",
+       "category": "cases"
+      },
+      {
+       "id": "cases-134",
+       "label": "Booking Funnel",
+       "category": "cases"
+      },
+      {
+       "id": "cases-135",
+       "label": "Host Marketplace",
+       "category": "cases"
+      },
+      {
+       "id": "cases-136",
+       "label": "Pricing",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-137",
+     "label": "Netflix",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-138",
+       "label": "Recommendations",
+       "category": "cases"
+      },
+      {
+       "id": "cases-139",
+       "label": "Watch Time",
+       "category": "cases"
+      },
+      {
+       "id": "cases-140",
+       "label": "Content Discovery",
+       "category": "cases"
+      },
+      {
+       "id": "cases-141",
+       "label": "Retention",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-142",
+     "label": "Spotify",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-143",
+       "label": "Discovery",
+       "category": "cases"
+      },
+      {
+       "id": "cases-144",
+       "label": "Recommendations",
+       "category": "cases"
+      },
+      {
+       "id": "cases-145",
+       "label": "Playlists",
+       "category": "cases"
+      },
+      {
+       "id": "cases-146",
+       "label": "Engagement",
+       "category": "cases"
+      }
+     ]
+    },
+    {
+     "id": "cases-147",
+     "label": "Stripe",
+     "category": "cases",
+     "children": [
+      {
+       "id": "cases-148",
+       "label": "Payments",
+       "category": "cases"
+      },
+      {
+       "id": "cases-149",
+       "label": "Fraud Detection",
+       "category": "cases"
+      },
+      {
+       "id": "cases-150",
+       "label": "Checkout",
+       "category": "cases"
+      },
+      {
+       "id": "cases-151",
+       "label": "Merchant Growth",
+       "category": "cases"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cases-152",
+   "label": "Communication",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-153",
+     "label": "Executive Summary",
+     "category": "cases"
+    },
+    {
+     "id": "cases-154",
+     "label": "Business Recommendations",
+     "category": "cases"
+    },
+    {
+     "id": "cases-155",
+     "label": "Data Storytelling",
+     "category": "cases"
+    },
+    {
+     "id": "cases-156",
+     "label": "Prioritization",
+     "category": "cases"
+    },
+    {
+     "id": "cases-157",
+     "label": "Presenting Trade-offs",
+     "category": "cases"
+    },
+    {
+     "id": "cases-158",
+     "label": "Stakeholder Communication",
+     "category": "cases"
+    },
+    {
+     "id": "cases-159",
+     "label": "Decision Memos",
+     "category": "cases"
+    },
+    {
+     "id": "cases-160",
+     "label": "Presentation Skills",
+     "category": "cases"
+    },
+    {
+     "id": "cases-161",
+     "label": "Handling Pushback",
+     "category": "cases"
+    },
+    {
+     "id": "cases-162",
+     "label": "Driving Decisions",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-163",
+   "label": "Interview Practice",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-164",
+     "label": "Google Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-165",
+     "label": "Meta Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-166",
+     "label": "Amazon Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-167",
+     "label": "Uber Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-168",
+     "label": "Airbnb Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-169",
+     "label": "Stripe Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-170",
+     "label": "Open-ended Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-171",
+     "label": "Estimation Questions",
+     "category": "cases"
+    },
+    {
+     "id": "cases-172",
+     "label": "Product Strategy Cases",
+     "category": "cases"
+    },
+    {
+     "id": "cases-173",
+     "label": "Mock Interviews",
+     "category": "cases"
+    }
+   ]
+  },
+  {
+   "id": "cases-174",
+   "label": "Business Case Projects",
+   "category": "cases",
+   "children": [
+    {
+     "id": "cases-175",
+     "label": "Diagnose a DAU Drop",
+     "category": "cases"
+    },
+    {
+     "id": "cases-176",
+     "label": "Improve a Signup Funnel",
+     "category": "cases"
+    },
+    {
+     "id": "cases-177",
+     "label": "Increase Marketplace Liquidity",
+     "category": "cases"
+    },
+    {
+     "id": "cases-178",
+     "label": "Reduce Subscription Churn",
+     "category": "cases"
+    },
+    {
+     "id": "cases-179",
+     "label": "Design an Experiment",
+     "category": "cases"
+    },
+    {
+     "id": "cases-180",
+     "label": "Executive Business Review",
+     "category": "cases"
+    },
+    {
+     "id": "cases-181",
+     "label": "Pricing Strategy Analysis",
+     "category": "cases"
+    },
+    {
+     "id": "cases-182",
+     "label": "Product Growth Strategy",
+     "category": "cases"
+    },
+    {
+     "id": "cases-183",
+     "label": "Company Case Presentation",
+     "category": "cases"
+    },
+    {
+     "id": "cases-184",
+     "label": "End-to-End Product Analytics Case",
+     "category": "cases"
+    }
+   ]
+  }
+ ],
+ "behavioral": [
+  {
+   "id": "behavioral-1",
+   "label": "Behavioral Interview Foundations",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-2",
+     "label": "Why Behavioral Interviews Matter",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-3",
+     "label": "What Companies Evaluate",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-4",
+     "label": "Leadership Principles",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-5",
+     "label": "Competency Frameworks",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-6",
+     "label": "STAR Method",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-7",
+     "label": "CAR Method",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-8",
+     "label": "PAR Method",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-9",
+     "label": "Structuring Answers",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-10",
+     "label": "Storytelling",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-11",
+     "label": "Common Mistakes",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-12",
+   "label": "Self Awareness",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-13",
+     "label": "Tell Me About Yourself",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-14",
+     "label": "Career Journey",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-15",
+     "label": "Strengths",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-16",
+     "label": "Weaknesses",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-17",
+     "label": "Career Goals",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-18",
+     "label": "Motivation",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-19",
+     "label": "Why Analytics?",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-20",
+     "label": "Why Product Analytics?",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-21",
+     "label": "Why This Company?",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-22",
+     "label": "Personal Brand",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-23",
+   "label": "Ownership",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-24",
+     "label": "Taking Initiative",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-25",
+     "label": "Going Beyond Responsibilities",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-26",
+     "label": "Accountability",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-27",
+     "label": "Delivering Under Pressure",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-28",
+     "label": "Meeting Deadlines",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-29",
+     "label": "Driving Impact",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-30",
+     "label": "Handling Ambiguity",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-31",
+     "label": "Decision Making",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-32",
+     "label": "Resource Constraints",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-33",
+     "label": "End-to-End Ownership",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-34",
+   "label": "Problem Solving",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-35",
+     "label": "Solving Difficult Problems",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-36",
+     "label": "Analytical Thinking",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-37",
+     "label": "Root Cause Analysis",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-38",
+     "label": "Data-Driven Decisions",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-39",
+     "label": "Prioritization",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-40",
+     "label": "Handling Ambiguity",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-41",
+     "label": "Creative Solutions",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-42",
+     "label": "Risk Assessment",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-43",
+     "label": "Trade-offs",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-44",
+     "label": "Learning from Failure",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-45",
+   "label": "Leadership",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-46",
+     "label": "Leading Without Authority",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-47",
+     "label": "Influencing Stakeholders",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-48",
+     "label": "Conflict Resolution",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-49",
+     "label": "Mentoring",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-50",
+     "label": "Cross-functional Collaboration",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-51",
+     "label": "Managing Expectations",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-52",
+     "label": "Driving Alignment",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-53",
+     "label": "Delegation",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-54",
+     "label": "Escalation",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-55",
+     "label": "Building Trust",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-56",
+   "label": "Communication",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-57",
+     "label": "Executive Communication",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-58",
+     "label": "Technical Communication",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-59",
+     "label": "Simplifying Complexity",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-60",
+     "label": "Presenting Insights",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-61",
+     "label": "Data Storytelling",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-62",
+     "label": "Stakeholder Management",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-63",
+     "label": "Handling Difficult Questions",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-64",
+     "label": "Giving Feedback",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-65",
+     "label": "Receiving Feedback",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-66",
+     "label": "Persuasion",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-67",
+   "label": "Collaboration",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-68",
+     "label": "Working with Product Managers",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-69",
+     "label": "Working with Engineers",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-70",
+     "label": "Working with Designers",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-71",
+     "label": "Working with Marketing",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-72",
+     "label": "Working with Executives",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-73",
+     "label": "Cross-team Alignment",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-74",
+     "label": "Managing Conflicts",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-75",
+     "label": "Building Relationships",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-76",
+     "label": "Team Success",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-77",
+     "label": "Remote Collaboration",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-78",
+   "label": "Adaptability",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-79",
+     "label": "Learning New Skills",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-80",
+     "label": "Fast-paced Environments",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-81",
+     "label": "Handling Change",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-82",
+     "label": "Failure Recovery",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-83",
+     "label": "Dealing with Uncertainty",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-84",
+     "label": "Prioritization Changes",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-85",
+     "label": "Managing Stress",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-86",
+     "label": "Continuous Improvement",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-87",
+     "label": "Growth Mindset",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-88",
+     "label": "Feedback Implementation",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-89",
+   "label": "Product Analyst Scenarios",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-90",
+     "label": "Disagreeing with a PM",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-91",
+     "label": "Convincing Leadership",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-92",
+     "label": "Handling Bad Data",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-93",
+     "label": "Missing Deadlines",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-94",
+     "label": "Ambiguous Requests",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-95",
+     "label": "Metrics Conflict",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-96",
+     "label": "Failed Experiment",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-97",
+     "label": "Incorrect Analysis",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-98",
+     "label": "Production Incident",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-99",
+     "label": "Executive Escalation",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-100",
+   "label": "Company Leadership Principles",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-101",
+     "label": "Amazon Leadership Principles",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-102",
+     "label": "Google Behaviors",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-103",
+     "label": "Meta Values",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-104",
+     "label": "Microsoft Culture",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-105",
+     "label": "Uber Principles",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-106",
+     "label": "Airbnb Core Values",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-107",
+     "label": "Stripe Operating Principles",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-108",
+     "label": "Netflix Culture Memo",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-109",
+     "label": "Atlassian Values",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-110",
+   "label": "Mock Behavioral Interviews",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-111",
+     "label": "Beginner",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-112",
+     "label": "Intermediate",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-113",
+     "label": "Senior Product Analyst",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-114",
+     "label": "Google Mock",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-115",
+     "label": "Meta Mock",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-116",
+     "label": "Amazon Mock",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-117",
+     "label": "Uber Mock",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-118",
+     "label": "Airbnb Mock",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-119",
+     "label": "Stripe Mock",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-120",
+     "label": "Feedback & Scoring",
+     "category": "behavioral"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-121",
+   "label": "Behavioral Interview Toolkit",
+   "category": "behavioral",
+   "children": [
+    {
+     "id": "behavioral-122",
+     "label": "Story Bank",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-123",
+     "label": "STAR Answer Builder",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-124",
+     "label": "Leadership Story Builder",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-125",
+     "label": "Failure Story Builder",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-126",
+     "label": "Conflict Story Builder",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-127",
+     "label": "Impact Calculator",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-128",
+     "label": "Behavioral Cheat Sheets",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-129",
+     "label": "Company-specific Question Banks",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-130",
+     "label": "Mock Interview Recorder",
+     "category": "behavioral"
+    },
+    {
+     "id": "behavioral-131",
+     "label": "AI Behavioral Coach",
+     "category": "behavioral"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "projects-1",
+   "label": "SQL Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-2",
+     "label": "Sales Analytics Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-3",
+     "label": "Customer Segmentation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-4",
+     "label": "Customer Lifetime Value Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-5",
+     "label": "Cohort Retention Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-6",
+     "label": "Churn Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-7",
+     "label": "Funnel Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-8",
+     "label": "Marketing Attribution",
+     "category": "projects"
+    },
+    {
+     "id": "projects-9",
+     "label": "Subscription Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-10",
+     "label": "Marketplace Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-11",
+     "label": "Inventory Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-12",
+     "label": "Revenue Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-13",
+     "label": "Financial KPI Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-14",
+     "label": "Fraud Detection Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-15",
+     "label": "User Engagement Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-16",
+     "label": "Product Usage Analysis",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-17",
+   "label": "Python Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-18",
+     "label": "Automated KPI Reports",
+     "category": "projects"
+    },
+    {
+     "id": "projects-19",
+     "label": "Data Cleaning Pipeline",
+     "category": "projects"
+    },
+    {
+     "id": "projects-20",
+     "label": "ETL Pipeline",
+     "category": "projects"
+    },
+    {
+     "id": "projects-21",
+     "label": "Customer Segmentation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-22",
+     "label": "Churn Prediction",
+     "category": "projects"
+    },
+    {
+     "id": "projects-23",
+     "label": "Recommendation Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-24",
+     "label": "Forecasting Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-25",
+     "label": "API Data Pipeline",
+     "category": "projects"
+    },
+    {
+     "id": "projects-26",
+     "label": "Dashboard Automation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-27",
+     "label": "Excel Automation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-28",
+     "label": "Data Quality Framework",
+     "category": "projects"
+    },
+    {
+     "id": "projects-29",
+     "label": "Web Scraping Pipeline",
+     "category": "projects"
+    },
+    {
+     "id": "projects-30",
+     "label": "Marketing Analytics Automation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-31",
+     "label": "Product Analytics Toolkit",
+     "category": "projects"
+    },
+    {
+     "id": "projects-32",
+     "label": "End-to-End Analytics Project",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-33",
+   "label": "Product Analytics Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-34",
+     "label": "DAU / WAU / MAU Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-35",
+     "label": "AARRR Metrics Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-36",
+     "label": "Retention Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-37",
+     "label": "Cohort Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-38",
+     "label": "Growth Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-39",
+     "label": "North Star Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-40",
+     "label": "Marketplace Health Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-41",
+     "label": "Subscription Analytics Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-42",
+     "label": "Executive KPI Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-43",
+     "label": "Product Funnel Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-44",
+     "label": "Experiment Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-45",
+     "label": "Customer Journey Dashboard",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-46",
+   "label": "Experimentation Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-47",
+     "label": "Design an A/B Test",
+     "category": "projects"
+    },
+    {
+     "id": "projects-48",
+     "label": "Pricing Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-49",
+     "label": "Notification Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-50",
+     "label": "Search Ranking Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-51",
+     "label": "Feature Rollout Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-52",
+     "label": "Onboarding Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-53",
+     "label": "Checkout Optimization",
+     "category": "projects"
+    },
+    {
+     "id": "projects-54",
+     "label": "Feed Ranking Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-55",
+     "label": "Recommendation Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-56",
+     "label": "Marketplace Experiment",
+     "category": "projects"
+    },
+    {
+     "id": "projects-57",
+     "label": "Experiment Readout",
+     "category": "projects"
+    },
+    {
+     "id": "projects-58",
+     "label": "Executive Decision Memo",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-59",
+   "label": "Dashboard Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-60",
+     "label": "Tableau Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-61",
+     "label": "Power BI Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-62",
+     "label": "Looker Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-63",
+     "label": "Executive Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-64",
+     "label": "Marketing Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-65",
+     "label": "Finance Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-66",
+     "label": "Product Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-67",
+     "label": "Operations Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-68",
+     "label": "Customer Success Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-69",
+     "label": "Company KPI Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-70",
+     "label": "Mobile Dashboard",
+     "category": "projects"
+    },
+    {
+     "id": "projects-71",
+     "label": "Interactive BI Dashboard",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-72",
+   "label": "Business Case Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-73",
+     "label": "Why Did DAU Drop?",
+     "category": "projects"
+    },
+    {
+     "id": "projects-74",
+     "label": "Revenue Declined Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-75",
+     "label": "Retention Investigation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-76",
+     "label": "Marketplace Liquidity Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-77",
+     "label": "Churn Diagnosis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-78",
+     "label": "Improve Activation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-79",
+     "label": "Pricing Strategy",
+     "category": "projects"
+    },
+    {
+     "id": "projects-80",
+     "label": "Growth Strategy",
+     "category": "projects"
+    },
+    {
+     "id": "projects-81",
+     "label": "Executive Business Review",
+     "category": "projects"
+    },
+    {
+     "id": "projects-82",
+     "label": "Product Strategy Recommendation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-83",
+     "label": "Product Launch Evaluation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-84",
+     "label": "Root Cause Investigation",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-85",
+   "label": "Company Case Studies",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-86",
+     "label": "Google Search Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-87",
+     "label": "Google YouTube Engagement",
+     "category": "projects"
+    },
+    {
+     "id": "projects-88",
+     "label": "Meta Feed Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-89",
+     "label": "Meta Reels Growth",
+     "category": "projects"
+    },
+    {
+     "id": "projects-90",
+     "label": "Amazon Marketplace Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-91",
+     "label": "Uber Marketplace Health",
+     "category": "projects"
+    },
+    {
+     "id": "projects-92",
+     "label": "Airbnb Booking Funnel",
+     "category": "projects"
+    },
+    {
+     "id": "projects-93",
+     "label": "Netflix Retention Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-94",
+     "label": "Spotify Recommendation Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-95",
+     "label": "Stripe Payments Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-96",
+     "label": "LinkedIn Engagement Analysis",
+     "category": "projects"
+    },
+    {
+     "id": "projects-97",
+     "label": "DoorDash Delivery Analytics",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-98",
+   "label": "End-to-End Capstone Projects",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-99",
+     "label": "E-commerce Analytics Platform",
+     "category": "projects"
+    },
+    {
+     "id": "projects-100",
+     "label": "SaaS Product Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-101",
+     "label": "Food Delivery Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-102",
+     "label": "Ride Sharing Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-103",
+     "label": "OTT Streaming Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-104",
+     "label": "FinTech Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-105",
+     "label": "EdTech Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-106",
+     "label": "HealthTech Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-107",
+     "label": "Social Media Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-108",
+     "label": "AI Product Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-109",
+     "label": "Travel Booking Analytics",
+     "category": "projects"
+    },
+    {
+     "id": "projects-110",
+     "label": "Marketplace Analytics Platform",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-111",
+   "label": "Portfolio Building",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-112",
+     "label": "GitHub Repository",
+     "category": "projects"
+    },
+    {
+     "id": "projects-113",
+     "label": "README Writing",
+     "category": "projects"
+    },
+    {
+     "id": "projects-114",
+     "label": "Project Documentation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-115",
+     "label": "Architecture Diagram",
+     "category": "projects"
+    },
+    {
+     "id": "projects-116",
+     "label": "Business Problem Statement",
+     "category": "projects"
+    },
+    {
+     "id": "projects-117",
+     "label": "Dataset Description",
+     "category": "projects"
+    },
+    {
+     "id": "projects-118",
+     "label": "SQL Walkthrough",
+     "category": "projects"
+    },
+    {
+     "id": "projects-119",
+     "label": "Python Walkthrough",
+     "category": "projects"
+    },
+    {
+     "id": "projects-120",
+     "label": "Dashboard Walkthrough",
+     "category": "projects"
+    },
+    {
+     "id": "projects-121",
+     "label": "Insights & Recommendations",
+     "category": "projects"
+    },
+    {
+     "id": "projects-122",
+     "label": "Resume Integration",
+     "category": "projects"
+    },
+    {
+     "id": "projects-123",
+     "label": "LinkedIn Showcase",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-124",
+   "label": "Open Datasets",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-125",
+     "label": "Kaggle",
+     "category": "projects"
+    },
+    {
+     "id": "projects-126",
+     "label": "Google Analytics Sample",
+     "category": "projects"
+    },
+    {
+     "id": "projects-127",
+     "label": "Instacart",
+     "category": "projects"
+    },
+    {
+     "id": "projects-128",
+     "label": "AdventureWorks",
+     "category": "projects"
+    },
+    {
+     "id": "projects-129",
+     "label": "Chinook Database",
+     "category": "projects"
+    },
+    {
+     "id": "projects-130",
+     "label": "Olist E-commerce",
+     "category": "projects"
+    },
+    {
+     "id": "projects-131",
+     "label": "NYC Taxi",
+     "category": "projects"
+    },
+    {
+     "id": "projects-132",
+     "label": "MovieLens",
+     "category": "projects"
+    },
+    {
+     "id": "projects-133",
+     "label": "Yelp",
+     "category": "projects"
+    },
+    {
+     "id": "projects-134",
+     "label": "Spotify Dataset",
+     "category": "projects"
+    },
+    {
+     "id": "projects-135",
+     "label": "Stack Overflow Survey",
+     "category": "projects"
+    },
+    {
+     "id": "projects-136",
+     "label": "Public Product Analytics Datasets",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-137",
+   "label": "Interview Portfolio",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-138",
+     "label": "Portfolio Review",
+     "category": "projects"
+    },
+    {
+     "id": "projects-139",
+     "label": "Project Presentation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-140",
+     "label": "Executive Summary",
+     "category": "projects"
+    },
+    {
+     "id": "projects-141",
+     "label": "Business Impact",
+     "category": "projects"
+    },
+    {
+     "id": "projects-142",
+     "label": "Technical Deep Dive",
+     "category": "projects"
+    },
+    {
+     "id": "projects-143",
+     "label": "Handling Questions",
+     "category": "projects"
+    },
+    {
+     "id": "projects-144",
+     "label": "Whiteboard Presentation",
+     "category": "projects"
+    },
+    {
+     "id": "projects-145",
+     "label": "Storytelling",
+     "category": "projects"
+    },
+    {
+     "id": "projects-146",
+     "label": "Mock Portfolio Review",
+     "category": "projects"
+    },
+    {
+     "id": "projects-147",
+     "label": "MAANG Interview Simulation",
+     "category": "projects"
+    }
+   ]
+  },
+  {
+   "id": "projects-148",
+   "label": "Portfolio Certification",
+   "category": "projects",
+   "children": [
+    {
+     "id": "projects-149",
+     "label": "Bronze Portfolio",
+     "category": "projects"
+    },
+    {
+     "id": "projects-150",
+     "label": "Silver Portfolio",
+     "category": "projects"
+    },
+    {
+     "id": "projects-151",
+     "label": "Gold Portfolio",
+     "category": "projects"
+    },
+    {
+     "id": "projects-152",
+     "label": "Platinum Portfolio",
+     "category": "projects"
+    },
+    {
+     "id": "projects-153",
+     "label": "Product Analyst Certification",
+     "category": "projects"
+    },
+    {
+     "id": "projects-154",
+     "label": "Senior Analyst Certification",
+     "category": "projects"
+    },
+    {
+     "id": "projects-155",
+     "label": "Portfolio Score",
+     "category": "projects"
+    },
+    {
+     "id": "projects-156",
+     "label": "Hiring Readiness Score",
+     "category": "projects"
+    },
+    {
+     "id": "projects-157",
+     "label": "Interview Readiness Report",
+     "category": "projects"
+    },
+    {
+     "id": "projects-158",
+     "label": "Graduation Project",
+     "category": "projects"
+    }
+   ]
+  }
+ ]
+}
